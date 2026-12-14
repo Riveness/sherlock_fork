@@ -16,9 +16,9 @@ Hubski
 Instapaper
 Linktree
 Memrise
-Minecraft
 ObservableHQ
 Odysee
+Outgress
 PCGamer
 Rarible
 Realmeye
@@ -29,13 +29,11 @@ Scribd
 Shelf
 SlideShare
 Spotify
-Strava
 TryHackMe
 Velomania
 Vero
 Wikipedia
 YandexMusic
-authorSTREAM
 dailykos
 fixya
 hunting
