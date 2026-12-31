@@ -4,7 +4,6 @@ AniWorld
 Apple Developer
 Apple Discussions
 Archive.org
-Blogger
 Championat
 Chatujme.cz
 Codecademy
@@ -17,7 +16,6 @@ GeeksforGeeks
 Hashnode
 Hubski
 Instapaper
-Itch.io
 Kongregate
 Linktree
 Memrise
@@ -49,4 +47,4 @@ mercadolivre
 opennet
 phpRU
 social.tchncs.de
-xHamster
+threads
